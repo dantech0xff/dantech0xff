@@ -61,6 +61,6 @@ _If you're shipping mobile apps or want to—let's talk._
 
 ## 💡 Quote of the Day
 
-> "Give a girl the right shoes, and she can conquer the world."
+> "A zen master's life is one continuous mistake."
 >
-> — *Bette Midler*
+> — *Dogen*
