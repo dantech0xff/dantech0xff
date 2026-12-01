@@ -61,6 +61,6 @@ _If you're shipping mobile apps or want to—let's talk._
 
 ## 💡 Quote of the Day
 
-> "A zen master's life is one continuous mistake."
+> "Simplicity is the soul of efficiency."
 >
-> — *Dogen*
+> — *Austin Freeman*
