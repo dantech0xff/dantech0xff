@@ -61,6 +61,6 @@ _If you're shipping mobile apps or want to—let's talk._
 
 ## 💡 Quote of the Day
 
-> "Simplicity is the soul of efficiency."
+> "It is better to light a single candle than to curse the darkness."
 >
-> — *Austin Freeman*
+> — *Eleanor Roosevelt*
