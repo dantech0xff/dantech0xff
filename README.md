@@ -61,6 +61,6 @@ _If you're shipping mobile apps or want to—let's talk._
 
 ## 💡 Quote of the Day
 
-> "What would life be if we had no courage to attempt anything?"
+> "Code is like humor. When you have to explain it, it's bad."
 >
-> — *Vincent van Gogh*
+> — *Cory House*
