@@ -61,6 +61,6 @@ _If you're shipping mobile apps or want to—let's talk._
 
 ## 💡 Quote of the Day
 
-> "Someone who points out your flaws to you is not necessarily your enemy. Someone who speaks of your virtues is not necessarily your friend."
+> "Simplicity is the soul of efficiency."
 >
-> — *Zen Proverb*
+> — *Austin Freeman*
