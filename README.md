@@ -61,6 +61,6 @@ _If you're shipping mobile apps or want to—let's talk._
 
 ## 💡 Quote of the Day
 
-> "Programs must be written for people to read, and only incidentally for machines to execute."
+> "Nothing is impossible. The word itself says 'I'm possible!'"
 >
-> — *Harold Abelson*
+> — *Audrey Hepburn*
