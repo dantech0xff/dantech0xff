@@ -61,6 +61,6 @@ _If you're shipping mobile apps or want to—let's talk._
 
 ## 💡 Quote of the Day
 
-> "Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away."
+> "Life is not just the passing of time. Life is the collection of experiences and their intensity."
 >
-> — *Antoine de Saint-Exupéry*
+> — *Jim Rohn*
