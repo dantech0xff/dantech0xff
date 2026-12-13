@@ -61,6 +61,6 @@ _If you're shipping mobile apps or want to—let's talk._
 
 ## 💡 Quote of the Day
 
-> "Life is not just the passing of time. Life is the collection of experiences and their intensity."
+> "What would you do if you weren't afraid?"
 >
-> — *Jim Rohn*
+> — *Spencer Johnson*
