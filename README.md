@@ -61,6 +61,6 @@ _If you're shipping mobile apps or want to—let's talk._
 
 ## 💡 Quote of the Day
 
-> "What would you do if you weren't afraid?"
+> "Every great developer you know got there by solving problems they were unqualified to solve until they actually did it."
 >
-> — *Spencer Johnson*
+> — *Patrick McKenzie*
