@@ -61,6 +61,6 @@ _If you're shipping mobile apps or want to—let's talk._
 
 ## 💡 Quote of the Day
 
-> "Every great developer you know got there by solving problems they were unqualified to solve until they actually did it."
+> "To think is easy. To act is hard. But the hardest thing in the world is to act in accordance with your thinking."
 >
-> — *Patrick McKenzie*
+> — *Johann Wolfgang von Goethe*
