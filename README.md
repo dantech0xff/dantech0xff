@@ -61,6 +61,6 @@ _If you're shipping mobile apps or want to—let's talk._
 
 ## 💡 Quote of the Day
 
-> "To think is easy. To act is hard. But the hardest thing in the world is to act in accordance with your thinking."
+> "It's not a bug — it's an undocumented feature."
 >
-> — *Johann Wolfgang von Goethe*
+> — *Anonymous*
