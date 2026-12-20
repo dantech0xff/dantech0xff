@@ -61,6 +61,6 @@ _If you're shipping mobile apps or want to—let's talk._
 
 ## 💡 Quote of the Day
 
-> "Success is walking from failure to failure with no loss of enthusiasm."
+> "The people who succeed are irrationally passionate about something."
 >
-> — *Colin R. Davis*
+> — *Naval Ravikant*
