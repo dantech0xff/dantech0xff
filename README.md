@@ -61,6 +61,6 @@ _If you're shipping mobile apps or want to—let's talk._
 
 ## 💡 Quote of the Day
 
-> "Leadership is solving problems"
+> "As a matter of fact is an expression that precedes many an expression that isn't."
 >
-> — *Colin Powell*
+> — *Laurence J. Peter*
